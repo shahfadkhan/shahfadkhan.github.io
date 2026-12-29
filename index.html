@@ -1,25 +1,137 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0e13"><title>Shahfad Khan | Web Developer</title>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0c0b">
+<meta name="description" content="Shahfad Khan — Web Developer. I build thoughtful digital experiences with code, curiosity and precision.">
+<title>Shahfad Khan — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0e13;--panel:#141d24;--ink:#f4f2ec;--muted:#a7b0b8;--gold:#d6b477;--mint:#78c8b6;--line:#ffffff20;--mono:'DM Mono',monospace;--display:'Space Grotesk',sans-serif;--serif:'Playfair Display',serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:radial-gradient(ellipse at 12% 10%,#23453c55,transparent 34%),radial-gradient(ellipse at 90% 40%,#71542b26,transparent 35%),var(--bg);color:var(--ink);font:16px/1.7 Manrope,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 42px));margin:auto}.mono{font: .67rem var(--mono);letter-spacing:.14em;color:var(--gold)}header{position:sticky;top:0;z-index:9;background:#0b0e13df;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.25rem var(--display);letter-spacing:-.06em}.brand span{color:var(--gold)}nav{display:flex;gap:25px;font-size:.8rem;color:#c3c8ca}nav a:hover{color:var(--gold)}.btn{display:inline-block;border:1px solid #d6b47788;padding:10px 16px;color:var(--gold);font-size:.72rem;letter-spacing:.08em;font-weight:700}.btn.primary{background:var(--gold);color:#101318}.menu{display:none;background:none;color:white;border:1px solid var(--line);padding:7px 10px}
-.hero{min-height:650px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px;padding:75px 0}.eyebrow{font: .67rem var(--mono);letter-spacing:.15em;color:var(--gold)}h1{font:700 clamp(3.7rem,8vw,7.2rem)/.94 var(--display);letter-spacing:-.09em;margin:25px 0}h1 span{display:block;color:var(--gold)}.role{font:500 1.25rem var(--serif)}.lead{color:var(--muted);max-width:510px;font-size:.92rem}.actions{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}.meta{display:flex;gap:20px;flex-wrap:wrap;margin-top:42px;font: .62rem var(--mono);letter-spacing:.1em;color:#89949a}.meta span:before{content:'◆ ';color:var(--mint)}
-.visual{height:420px;position:relative;display:grid;place-items:center}.orbit{position:absolute;width:330px;height:330px;border:1px solid #d6b47777;border-radius:50%;animation:spin 22s linear infinite}.orbit:before,.orbit:after{content:'';position:absolute;inset:28px;border:1px dashed #78c8b677;border-radius:50%}.orbit:after{inset:68px;border-style:solid;border-color:#d6b47755}@keyframes spin{to{transform:rotate(360deg)}}.core{z-index:2;width:230px;height:230px;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 35% 25%,#29413c,#121a20 70%);border:1px solid #78c8b677;box-shadow:0 0 80px #78c8b622}.core strong{font:600 4rem var(--serif);color:var(--gold)}.core small{display:block;font: .58rem var(--mono);letter-spacing:.15em}.sat{position:absolute;z-index:3;width:165px;padding:15px;background:linear-gradient(145deg,#1b2930f5,#111720f5);border:1px solid #ffffff30;box-shadow:0 20px 50px #0008;animation:float 5s ease-in-out infinite}.sat.a{top:20px;right:0}.sat.b{bottom:20px;left:0;animation-delay:-2.5s}@keyframes float{50%{translate:0 -16px}}.sat small{display:block;color:var(--mint);font: .58rem var(--mono)}.sat b{display:block;margin:7px 0 2px;font:600 1rem var(--display)}.sat span{font-size:.67rem;color:var(--muted)}
-section{padding:88px 0;border-top:1px solid var(--line)}.head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:38px}.head p{max-width:380px;color:var(--muted);font-size:.83rem;margin:0}.num{font: .64rem var(--mono);letter-spacing:.14em;color:var(--gold)}h2{font:600 clamp(2.3rem,5vw,4rem)/1.07 var(--display);letter-spacing:-.07em;margin:9px 0}h2 em{font:600 .95em var(--serif);color:var(--gold)}.about{display:grid;grid-template-columns:.75fr 1.25fr;gap:50px}.mark{min-height:270px;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#1b2a2b,#111820);border:1px solid #78c8b655}.mark:before{content:'';position:absolute;width:200px;height:200px;border:1px solid var(--gold);border-radius:50%;box-shadow:0 0 0 25px #d6b47710,0 0 0 50px #78c8b610}.mark strong{font:600 5rem var(--serif);color:var(--gold);z-index:1}.mark small{position:absolute;bottom:15px;left:18px}.copy p{font-size:.88rem;color:#bac2c3;margin:0 0 16px}.copy strong{color:var(--ink)}.interests{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}.interest,.skill,.project,.journey article{background:#141d24d9;border:1px solid var(--line);padding:17px}.interest small{font: .58rem var(--mono);color:var(--mint)}.interest h3{font:600 1rem var(--display);margin:6px 0}.interest p,.skill p,.project p,.journey p{font-size:.74rem;color:var(--muted);margin:0}.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.skill{padding:21px}.skill b{font:600 1.7rem var(--display);color:var(--mint)}.skill h3{font:600 1rem var(--display);margin:12px 0 4px}.projects,.journey{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project{min-height:210px;background:linear-gradient(145deg,#19252c,#121821);position:relative;overflow:hidden}.project small{font: .6rem var(--mono);color:var(--mint)}.project h3{font:600 1.4rem var(--display);margin:28px 0 7px}.journey h3{font:600 1.05rem var(--display);margin:9px 0 5px}.contact{padding:clamp(26px,6vw,58px);border:1px solid #d6b47777;background:radial-gradient(ellipse at 90% 0,#d6b47720,transparent 45%),#141d24}.contactrow{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.contactrow p{max-width:460px;color:var(--muted);font-size:.82rem}footer{padding:25px 0;color:#89949a;font: .63rem var(--mono)}footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}.reveal{opacity:0;transform:translateY(20px);transition:.7s}.reveal.show{opacity:1;transform:none}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:60px}.visual{height:360px}.about{grid-template-columns:1fr}.head{display:block}.head p{margin-top:12px}.skills{grid-template-columns:1fr 1fr}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#101820;padding:20px;flex-direction:column}nav.open{display:flex}.menu{display:block}.navbtn{display:none}}
-@media(max-width:540px){.wrap{width:calc(100% - 34px)}.visual{height:320px}.orbit{width:250px;height:250px}.core{width:180px;height:180px}.sat{width:135px;padding:12px}.sat.a{right:-2px}.sat.b{left:-2px}.projects,.journey{grid-template-columns:1fr}section{padding:70px 0}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
-</style></head><body>
-<header><div class="wrap nav"><a class="brand" href="#home">SHAHFAD <span>/</span> KHAN</a><nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#interests">Interests</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">GET IN TOUCH ↗</a><button class="menu" id="menu">☰</button></div></header>
-<main><div class="wrap hero" id="home"><div class="reveal"><div class="eyebrow">WEB DEVELOPER · IN THE MAKING</div><h1>Shahfad<span>Khan.</span></h1><div class="role">Technology, ideas & thoughtful design.</div><p class="lead">I’m an aspiring web developer building my foundation in HTML, CSS, JavaScript and Python. Alongside technology, I study Political Science and have a deep interest in Urdu literature.</p><div class="actions"><a class="btn primary" href="#projects">VIEW MY WORK ↗</a><a class="btn" href="#about">MORE ABOUT ME</a></div><div class="meta"><span>BEGINNER DEVELOPER</span><span>HTML · CSS · JS · PYTHON</span></div></div>
-<div class="visual reveal"><div class="orbit"></div><div class="core"><div><strong>SK</strong><small>IDEAS IN MOTION</small></div></div><div class="sat a"><small>01 / TECHNOLOGY</small><b>Web Development</b><span>Design · Code · Build</span></div><div class="sat b"><small>02 / HUMANITIES</small><b>Ideas & Literature</b><span>Politics · Urdu Adab</span></div></div></div>
-<section id="about"><div class="wrap"><div class="head reveal"><div><div class="num">01 — PROFILE</div><h2>A little about <em>me.</em></h2></div><p>A developing technical skill set, supported by an interest in society, ideas and language.</p></div><div class="about"><div class="mark reveal"><strong>SK</strong><small class="mono">SHAHFAD KHAN · PROFILE</small></div><div class="copy reveal"><p>I’m <strong>Shahfad Khan</strong>, an aspiring web developer interested in how technology shapes the way people communicate, create and access information.</p><p>I’m currently learning HTML, CSS, JavaScript and Python, with a focus on strengthening the fundamentals through practice and personal projects. I’m interested in clean interfaces, practical problem-solving and turning ideas into working digital experiences.</p><p>My academic interests extend to <strong>Political Science</strong> and <strong>Urdu literature</strong>. Political Science broadens my understanding of institutions, public life and different perspectives; Urdu adab deepens my appreciation for language, culture and expression.</p><p>I value clear thinking, consistent learning and work that has a purpose. My aim is to keep developing a versatile perspective while building the skills to create useful digital experiences.</p><div class="interests"><div class="interest"><small>ACADEMIC INTEREST</small><h3>Political Science</h3><p>Governance, society & public affairs.</p></div><div class="interest"><small>LITERARY INTEREST</small><h3>Urdu Literature</h3><p>Language, poetry & literary thought.</p></div></div></div></div></div></section>
-<section id="skills"><div class="wrap"><div class="head reveal"><div><div class="num">02 — TECHNICAL SKILLS</div><h2>My current <em>toolkit.</em></h2></div><p>Core technologies I’m studying and applying as I develop my web development skills.</p></div><div class="skills"><article class="skill reveal"><b>&lt;/&gt;</b><h3>HTML</h3><p>Semantic structure and accessible web content.</p></article><article class="skill reveal"><b>✳</b><h3>CSS</h3><p>Layouts, visual styling and responsive design.</p></article><article class="skill reveal"><b>JS</b><h3>JavaScript</h3><p>Programming fundamentals and web interactivity.</p></article><article class="skill reveal"><b>Py</b><h3>Python</h3><p>Programming foundations and problem-solving.</p></article></div></div></section>
-<section id="projects"><div class="wrap"><div class="head reveal"><div><div class="num">03 — SELECTED WORK</div><h2>Projects & <em>practice.</em></h2></div><p>A growing collection. Replace these placeholders with completed work and live project links.</p></div><div class="projects"><article class="project reveal"><small>01 / FRONT-END DEVELOPMENT</small><h3>Personal Portfolio</h3><p>A responsive personal website presenting my background, interests and growing technical skill set.</p></article><article class="project reveal"><small>02 / UPCOMING PROJECT</small><h3>More work in progress</h3><p>New HTML, CSS, JavaScript and Python projects will be featured here as I complete them.</p></article></div></div></section>
-<section id="interests"><div class="wrap"><div class="head reveal"><div><div class="num">04 — BEYOND CODE</div><h2>Interests that shape <em>perspective.</em></h2></div><p>Technology is one part of what I explore; social thought and literature bring another dimension.</p></div><div class="journey"><article class="reveal"><div class="num">POLITICAL SCIENCE</div><h3>Society, systems & governance</h3><p>Exploring political institutions, public policy, power, citizenship and ideas that shape societies.</p></article><article class="reveal"><div class="num">URDU ADAB</div><h3>Language, culture & expression</h3><p>Appreciating Urdu prose and poetry, its literary traditions, and the way words carry ideas and emotion.</p></article></div></div></section>
-<section id="contact"><div class="wrap"><div class="contact reveal"><div class="num">05 — CONTACT</div><h2>Let’s connect and <em>exchange ideas.</em></h2><div class="contactrow"><p>Open to meaningful conversations, learning opportunities and collaborations. Reach out and say hello.</p><a class="btn primary" href="mailto:your-email@example.com?subject=Hello%20Shahfad">CONTACT ME ↗</a></div></div></div></section></main>
-<footer><div class="wrap"><span>SHAHFAD / KHAN</span><span>WEB DEVELOPMENT · POLITICAL SCIENCE · URDU ADAB</span><span>© <span id="year"></span></span></div></footer>
+:root{--bg:#0b0c0b;--fg:#f2f0e9;--muted:#96968d;--lime:#d7ff35;--line:rgba(242,240,233,.24);--mono:"DM Mono",monospace;--sans:"Space Grotesk",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--sans);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1px);background-size:29px 29px;opacity:.42}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,calc(100% - 76px));margin:auto}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:34px 0 0;font:14px var(--mono);letter-spacing:.02em;color:var(--fg)}
+.topbar .place{color:var(--muted)}.hero{padding:105px 0 80px;position:relative}
+.eyebrow{font:16px var(--mono);color:var(--muted);margin:0 0 22px}
+h1{font-size:clamp(76px,14.5vw,184px);line-height:.79;letter-spacing:-.095em;margin:0;font-weight:700;max-width:1000px}
+h1 .surname{display:table;background:var(--lime);color:#0b0c0b;padding:5px 17px 13px 8px;margin:14px 0 0 -8px;letter-spacing:-.09em}
+.intro-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;margin-top:70px;align-items:start}
+.terminal{font:15px var(--mono);color:var(--muted);line-height:1.8}.terminal strong{color:var(--fg);font-weight:500}
+.terminal .cursor{display:inline-block;width:8px;height:22px;background:var(--lime);vertical-align:middle;margin-left:8px;animation:blink 1s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.lead{font-size:clamp(23px,3vw,36px);line-height:1.36;letter-spacing:-.045em;margin:0;max-width:650px}.mark{background:var(--lime);color:#10110c;padding:0 5px}
+.meta{font:14px var(--mono);color:var(--muted);margin-top:34px;line-height:1.7}
+.rule{border:0;border-top:1px solid var(--line);margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:48px 0 68px}
+.stat-num{font-size:clamp(56px,8vw,100px);line-height:1;letter-spacing:-.08em;margin:0 0 15px}.stat-copy{font-size:17px;line-height:1.55;color:var(--muted);max-width:290px;margin:0}
+.section-head{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 30px}.section-kicker{font:14px var(--mono);color:var(--muted)}h2{font-size:clamp(34px,6vw,68px);letter-spacing:-.07em;line-height:.95;margin:0}
+.machine-section{padding:66px 0 75px}.machine{min-height:360px;display:grid;place-items:center;position:relative;overflow:hidden}
+.machine svg{width:min(720px,94%);height:auto;overflow:visible}
+.ring{transform-origin:360px 175px;animation:spin 24s linear infinite}.ring.reverse{animation:spinback 17s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes spinback{to{transform:rotate(-360deg)}}
+.core-pulse{transform-origin:360px 175px;animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.12);opacity:.72}}
+.machine-caption{font:14px var(--mono);color:var(--muted);text-align:center;margin-top:-5px}
+.machine-note{display:table;margin:22px auto 0;background:var(--lime);color:#10110c;padding:7px 14px;font:13px var(--mono);letter-spacing:.03em}
+.skills{padding:65px 0 75px}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:35px}
+.skill{padding:25px 22px;min-height:145px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.skill small{font:12px var(--mono);color:var(--muted)}.skill h3{font-size:25px;letter-spacing:-.05em;margin:26px 0 0}
+.work{padding:65px 0 78px}.project{display:grid;grid-template-columns:100px 1fr auto;gap:24px;align-items:center;padding:28px 0;border-top:1px solid var(--line)}
+.project:last-child{border-bottom:1px solid var(--line)}.project-index{font:14px var(--mono);color:var(--muted)}.project h3{font-size:clamp(23px,3vw,34px);letter-spacing:-.05em;margin:0 0 7px}.project p{color:var(--muted);margin:0;font-size:16px;line-height:1.5}.tag{font:12px var(--mono);border:1px solid var(--line);border-radius:99px;padding:8px 12px;color:var(--muted);white-space:nowrap}
+.beyond{padding:55px 0 70px;display:grid;grid-template-columns:1fr 1.5fr;gap:60px;border-top:1px solid var(--line)}
+.beyond p{font-size:19px;line-height:1.6;color:var(--muted);margin:0}.beyond strong{color:var(--fg);font-weight:500}
+.contact{padding:70px 0 90px;border-top:1px solid var(--line)}.contact h2{font-size:clamp(54px,10vw,120px);max-width:850px;margin:20px 0 32px}
+.contact-link{display:inline-flex;align-items:center;gap:14px;background:var(--lime);color:#10110c;padding:14px 20px;border-radius:99px;font:15px var(--mono);transition:transform .2s}.contact-link:hover{transform:translateY(-4px)}
+.footer{display:flex;justify-content:space-between;padding:24px 0 35px;border-top:1px solid var(--line);font:12px var(--mono);color:var(--muted)}
+.navdock{position:fixed;z-index:5;bottom:22px;left:50%;transform:translateX(-50%);display:flex;gap:7px;padding:8px;border:1px solid rgba(242,240,233,.55);background:rgba(11,12,11,.88);backdrop-filter:blur(16px);border-radius:99px}
+.navdock a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font:16px var(--mono);color:var(--fg);transition:.2s}.navdock a:hover,.navdock a.active{background:var(--lime);color:#10110c}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .75s ease,transform .75s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:700px){.wrap{width:calc(100% - 40px)}.topbar{font-size:11px;padding-top:24px}.hero{padding:86px 0 58px}h1{font-size:clamp(67px,17vw,116px)}h1 .surname{padding:5px 10px 10px 5px;margin-top:11px}.intro-grid{grid-template-columns:1fr;gap:30px;margin-top:54px}.lead{font-size:25px}.stats{grid-template-columns:1fr;gap:34px;padding:40px 0 52px}.stat-num{font-size:72px;margin-bottom:8px}.machine-section{padding:50px 0}.machine{min-height:260px}.machine svg{width:110%}.skill-grid{grid-template-columns:repeat(2,1fr)}.skill{min-height:120px;padding:18px}.skill h3{font-size:21px;margin-top:20px}.project{grid-template-columns:42px 1fr;gap:12px}.project .tag{grid-column:2;justify-self:start}.beyond{grid-template-columns:1fr;gap:22px;padding:45px 0}.beyond p{font-size:17px}.contact{padding:55px 0 75px}.footer{font-size:10px;gap:15px}.navdock{bottom:12px}.navdock a{width:43px;height:43px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="wrap topbar"><a href="#home">shahfad.exe</a><span class="place">jammu · india</span></header>
+<main>
+<section class="wrap hero" id="home">
+<p class="eyebrow">hi, i'm</p>
+<h1>Shahfad<span class="surname">Khan</span></h1>
+<div class="intro-grid">
+<div class="terminal">~/shahfad $ whoami<br><strong>web developer · learning by building</strong><span class="cursor"></span><br><br>~/shahfad $ status<br><strong>curious mind. clean code. big ideas.</strong></div>
+<div><p class="lead">I build for the web — turning <span class="mark">ideas into interactive experiences</span>, one thoughtful line of code at a time.</p><p class="meta">HTML · CSS · JAVASCRIPT · PYTHON<br>INDEPENDENT LEARNER / BEGINNER DEVELOPER</p></div>
+</div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+<section class="wrap stats reveal" aria-label="At a glance">
+<div><p class="stat-num">01</p><p class="stat-copy">A developer in progress, focused on learning the fundamentals and building with purpose.</p></div>
+<div><p class="stat-num">04</p><p class="stat-copy">Core tools in my current stack: HTML, CSS, JavaScript and Python.</p></div>
+<div><p class="stat-num">∞</p><p class="stat-copy">Ideas to explore. Problems to solve. New things to make.</p></div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+<section class="wrap machine-section reveal" id="lab">
+<div class="section-head"><h2>Motion study.</h2><span class="section-kicker">fig. 01 — kinetic core</span></div>
+<div class="machine">
+<svg viewBox="0 0 720 350" role="img" aria-label="Animated orbital mechanism">
+<defs><filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g class="ring" fill="none" stroke="#d7ff35" stroke-width="2" opacity=".8">
+<circle cx="360" cy="175" r="126" stroke-dasharray="3 12"/><circle cx="360" cy="175" r="153" stroke-dasharray="1 18"/>
+<path d="M360 22v25 M360 303v25 M207 175h25 M488 175h25 M252 67l18 18 M450 265l18 18 M252 283l18-18 M450 85l18-18"/>
+</g>
+<g class="ring reverse" fill="none" stroke="#f2f0e9" stroke-width="1.5" opacity=".7">
+<ellipse cx="360" cy="175" rx="230" ry="73" transform="rotate(-24 360 175)"/>
+<ellipse cx="360" cy="175" rx="230" ry="73" transform="rotate(34 360 175)"/>
+</g>
+<g class="core-pulse" filter="url(#glow)">
+<circle cx="360" cy="175" r="55" fill="#d7ff35"/><circle cx="360" cy="175" r="23" fill="#0b0c0b"/>
+<circle cx="360" cy="175" r="8" fill="#f2f0e9"/>
+</g>
+<circle cx="164" cy="94" r="9" fill="#f2f0e9"/><circle cx="548" cy="240" r="8" fill="#d7ff35"/>
+<circle cx="565" cy="78" r="5" fill="#f2f0e9"/>
+</svg>
+</div>
+<p class="machine-caption">fig. 01 · ideas in motion · built to keep moving</p>
+<span class="machine-note">SCROLL TO EXPLORE ↓</span>
+</section>
+<div class="wrap"><hr class="rule"></div>
+<section class="wrap skills reveal" id="stack">
+<div class="section-head"><h2>Tools I use.</h2><span class="section-kicker">// current stack</span></div>
+<div class="skill-grid">
+<div class="skill"><small>01 / STRUCTURE</small><h3>HTML</h3></div>
+<div class="skill"><small>02 / DESIGN</small><h3>CSS</h3></div>
+<div class="skill"><small>03 / INTERACTION</small><h3>JavaScript</h3></div>
+<div class="skill"><small>04 / LOGIC</small><h3>Python</h3></div>
+</div>
+</section>
+<div class="wrap"><hr class="rule"></div>
+<section class="wrap work reveal" id="work">
+<div class="section-head"><h2>Selected work.</h2><span class="section-kicker">// things in the making</span></div>
+<div class="project"><span class="project-index">01</span><div><h3>Personal Portfolio</h3><p>A digital space to present my work, skills and ongoing journey.</p></div><span class="tag">HTML · CSS · JS</span></div>
+<div class="project"><span class="project-index">02</span><div><h3>Next Project</h3><p>A place for the next useful thing I build. More soon.</p></div><span class="tag">IN PROGRESS</span></div>
+</section>
+<section class="wrap beyond reveal" id="beyond">
+<div><span class="section-kicker">// outside the browser</span><h2 style="margin-top:17px">Beyond<br>the code.</h2></div>
+<p>Curiosity doesn't stop at technology. I also enjoy exploring <strong>Political Science</strong> and the depth of <strong>Urdu Adab</strong> — interests that widen how I read the world, language and ideas.</p>
+</section>
+<section class="wrap contact reveal" id="contact">
+<span class="section-kicker">// have an idea?</span>
+<h2>Let's make<br>something matter.</h2>
+<a class="contact-link" href="mailto:your.email@example.com">SAY HELLO <span>↗</span></a>
+<p class="meta">Replace this email address with your real contact email before publishing.</p>
+</section>
+</main>
+<footer class="wrap footer"><span>© 2026 SHAHFAD KHAN</span><span>DESIGNED WITH INTENT · BUILT WITH CODE</span></footer>
+<nav class="navdock" aria-label="Main navigation"><a class="active" href="#home" aria-label="Home">⌂</a><a href="#lab" aria-label="Motion study">◉</a><a href="#stack" aria-label="Skills">&lt;/&gt;</a><a href="#work" aria-label="Work">{ }</a><a href="#contact" aria-label="Contact">@</a></nav>
 <script>
-const m=document.getElementById('menu'),n=document.getElementById('nav');m.addEventListener('click',()=>{let o=n.classList.toggle('open');m.textContent=o?'×':'☰'});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');m.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>io.observe(x));const v=document.querySelector('.visual');if(matchMedia('(pointer:fine)').matches){v.addEventListener('pointermove',e=>{let r=v.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;v.querySelectorAll('.sat').forEach((s,i)=>{s.style.marginLeft=x*(i?18:12)+'px';s.style.marginTop=y*(i?14:10)+'px'})});v.addEventListener('pointerleave',()=>v.querySelectorAll('.sat').forEach(s=>s.style.margin=''))}
-</script></body></html>
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const links=[...document.querySelectorAll('.navdock a')];
+const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))}}),{rootMargin:'-40% 0px -50% 0px'});
+sections.forEach(s=>navObserver.observe(s));
+</script>
+</body>
+</html>
