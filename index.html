@@ -1,148 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#11110f" />
-  <meta name="description" content="Shahfad Khan — beginner web developer learning to build thoughtful digital experiences with HTML, CSS, JavaScript and Python." />
-  <title>Shahfad Khan — Web Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#11110f;--panel:#191916;--panel2:#20201b;--text:#f3f0e8;--muted:#a7a397;--gold:#d6bd86;--gold2:#a88c55;--line:rgba(214,189,134,.2);--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif;--serif:"Playfair Display",serif}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:radial-gradient(#d6bd86 .55px,transparent .55px);background-size:6px 6px;mask-image:linear-gradient(to bottom,black,transparent 75%);z-index:-1}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.mono{font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}.gold{color:var(--gold)}.muted{color:var(--muted)}
-    header{position:sticky;top:0;z-index:20;background:rgba(17,17,15,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(214,189,134,.12)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:var(--serif);font-size:1.55rem;color:var(--gold);letter-spacing:.04em}.nav-links{display:flex;gap:30px;align-items:center;font-size:.82rem;color:#d5d0c4}.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--gold)}.nav-cta,.button{border:1px solid var(--gold2);padding:11px 17px;border-radius:2px;color:var(--gold);font-size:.78rem;letter-spacing:.04em;transition:.25s;display:inline-flex;align-items:center;gap:10px}.nav-cta:hover,.button:hover{background:var(--gold);color:#171611}.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 11px;font-size:1.1rem}
-    .hero{min-height:690px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:60px;padding:100px 0 90px}.eyebrow{display:flex;align-items:center;gap:13px;margin-bottom:28px}.eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}h1{font-size:clamp(3.6rem,8vw,7.5rem);line-height:.98;letter-spacing:-.075em;margin:0 0 25px;font-weight:700}h1 span{font-family:var(--serif);font-weight:500;font-style:italic;color:var(--gold);letter-spacing:-.055em}.hero-copy{font-size:1.05rem;color:#bcb8ad;max-width:540px;margin:0 0 32px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.button.primary{background:var(--gold);color:#171611}.button.primary:hover{background:#ead6a9}.hero-note{margin-top:54px;display:flex;gap:26px;flex-wrap:wrap;color:var(--muted);font-size:.76rem}.hero-note span{display:flex;align-items:center;gap:8px}.dot{width:6px;height:6px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
-    .visual{position:relative;min-height:390px;display:grid;place-items:center}.orbit{width:min(350px,80vw);aspect-ratio:1;border:1px solid rgba(214,189,134,.28);border-radius:50%;position:relative;display:grid;place-items:center}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(214,189,134,.16);border-radius:50%}.orbit:before{inset:26px}.orbit:after{inset:58px}.monogram{width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#393326,#171713 68%);border:1px solid var(--gold2);display:grid;place-items:center;font-family:var(--serif);font-size:5.3rem;color:var(--gold);box-shadow:0 0 70px rgba(214,189,134,.09),inset 0 0 40px rgba(214,189,134,.08)}.orbit-label{position:absolute;background:var(--bg);padding:7px 12px;border:1px solid var(--line);font: .65rem var(--mono);letter-spacing:.1em;color:var(--gold)}.label-top{top:35px;right:-16px}.label-bottom{bottom:42px;left:-22px}.spark{position:absolute;width:8px;height:8px;background:var(--gold);border-radius:50%;box-shadow:0 0 18px var(--gold)}.spark.one{top:14%;left:22%}.spark.two{right:12%;bottom:22%;width:5px;height:5px}
-    section{padding:100px 0;border-top:1px solid rgba(214,189,134,.12)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px}.section-index{font: .7rem var(--mono);color:var(--gold)}h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1.08;letter-spacing:-.06em;margin:10px 0 0}h2 em{font-family:var(--serif);font-weight:500;color:var(--gold)}.section-intro{max-width:390px;color:var(--muted);font-size:.9rem}
-    .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}.about-mark{min-height:290px;background:linear-gradient(145deg,#25231d,#151512);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.about-mark:before{content:"SK";font:clamp(7rem,18vw,13rem) var(--serif);color:rgba(214,189,134,.12);letter-spacing:-.12em}.about-mark small{position:absolute;bottom:20px;left:22px}.about-text p{color:#bdb9ae;margin:0 0 18px}.about-facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:30px}.fact{padding:17px;background:var(--panel);border:1px solid rgba(214,189,134,.12)}.fact strong{display:block;color:var(--gold);font-size:.9rem}.fact span{font-size:.75rem;color:var(--muted)}
-    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.skill{background:var(--panel);border:1px solid rgba(214,189,134,.14);padding:25px 20px;min-height:150px;transition:transform .25s,border-color .25s}.skill:hover{transform:translateY(-5px);border-color:var(--gold2)}.skill .num{font: .68rem var(--mono);color:var(--gold2)}.skill h3{font-size:1.1rem;margin:22px 0 5px}.skill p{font-size:.76rem;color:var(--muted);margin:0}
-    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--panel);border:1px solid rgba(214,189,134,.15);padding:28px;min-height:240px;position:relative;overflow:hidden}.project:after{content:"";position:absolute;width:170px;height:170px;border:1px solid rgba(214,189,134,.12);border-radius:50%;right:-55px;bottom:-75px;box-shadow:0 0 0 22px rgba(214,189,134,.025),0 0 0 44px rgba(214,189,134,.02)}.project-top{display:flex;justify-content:space-between;align-items:center}.project h3{font:1.65rem var(--serif);margin:34px 0 8px}.project p{color:var(--muted);font-size:.85rem;max-width:390px}.tag{font: .65rem var(--mono);color:var(--gold);border:1px solid var(--line);padding:6px 9px}.project .status{font: .65rem var(--mono);color:#aaa28f}
-    .learning{display:grid;grid-template-columns:1fr 1fr;gap:18px}.learning-card{padding:28px;background:linear-gradient(135deg,#211f19,#171714);border:1px solid var(--line)}.learning-card h3{font-size:1.2rem;margin:12px 0}.learning-card p{font-size:.86rem;color:var(--muted);margin:0}.learning-card .icon{font-size:1.4rem;color:var(--gold)}
-    .contact-box{padding:clamp(30px,6vw,70px);border:1px solid var(--gold2);background:radial-gradient(ellipse at 90% 10%,rgba(214,189,134,.1),transparent 45%),var(--panel)}.contact-box h2{max-width:700px;margin:12px 0 20px}.contact-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.contact-bottom p{color:var(--muted);max-width:460px;font-size:.9rem}
-    footer{padding:28px 0;color:var(--muted);font-size:.72rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-inner strong{color:var(--gold);font-family:var(--serif);font-size:1rem}
-    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
-    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:20px;padding:85px 0 65px}.visual{min-height:320px}.orbit{width:290px}.monogram{width:155px;height:155px;font-size:4.3rem}.about-grid{grid-template-columns:1fr;gap:28px}.about-mark{min-height:210px}.skills-grid{grid-template-columns:repeat(2,1fr)}.section-head{display:block}.section-intro{margin-top:18px}.nav-links{display:none;position:absolute;top:76px;left:0;right:0;background:#171714;padding:22px 24px 28px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}}
-    @media(max-width:540px){.wrap{width:min(100% - 34px,1120px)}.hero{min-height:auto}h1{font-size:clamp(3.4rem,17vw,5.5rem)}section{padding:74px 0}.skills-grid,.projects,.learning{grid-template-columns:1fr}.skill{min-height:125px}.project{min-height:220px}.about-facts{gap:8px}.fact{padding:13px}.hero-note{gap:14px}.contact-bottom{align-items:flex-start;flex-direction:column}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
-  </style>
-</head>
-<body>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#home" aria-label="Shahfad Khan home">SK</a>
-    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
-    </nav>
-    <a class="nav-cta" href="#contact">LET'S CONNECT <span>↗</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
-  </div>
-</header>
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10121d"><title>Shahfad Khan | Web Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#10121d;--panel:#1a1e30;--text:#f5f6ff;--muted:#a7adc4;--cyan:#65e5dc;--violet:#a89bff;--pink:#ff91b9;--line:#343852;--mono:"DM Mono",monospace;--sans:Manrope,sans-serif;--display:"Space Grotesk",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 10% 8%,#1b3440 0,transparent 30%),radial-gradient(ellipse at 90% 30%,#292341 0,transparent 32%),var(--bg);color:var(--text);font-family:var(--sans);line-height:1.65}body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#d5dcff55 .6px,transparent .6px);background-size:25px 25px;opacity:.25}.wrap{width:min(1100px,calc(100% - 42px));margin:auto}.mono{font: .68rem var(--mono);letter-spacing:.12em;color:var(--cyan)}a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:9;background:#10121ddd;backdrop-filter:blur(15px);border-bottom:1px solid #ffffff14}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font:700 1.5rem var(--display)}.logo b{color:var(--cyan)}nav{display:flex;gap:27px;font-size:.82rem;color:#cbd0e3}nav a:hover{color:var(--cyan)}.navbtn,.btn{border:1px solid #65e5dc88;border-radius:99px;padding:10px 17px;color:var(--cyan);font-size:.76rem;font-weight:700}.navbtn:hover,.btn:hover{background:var(--cyan);color:#10121d}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px}
+.hero{min-height:650px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:25px;padding:80px 0}.status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);padding:8px 13px;border-radius:99px;background:#1a1e3077}.pulse{width:7px;height:7px;background:var(--cyan);border-radius:50%;box-shadow:0 0 0 6px #65e5dc20;animation:pulse 1.8s infinite}@keyframes pulse{50%{box-shadow:0 0 0 11px transparent}}
+h1{font:700 clamp(3.7rem,8vw,7.5rem)/.94 var(--display);letter-spacing:-.09em;margin:26px 0}h1 span{display:block;color:var(--cyan);text-shadow:0 0 40px #65e5dc33}.lead{color:#bbc1d6;max-width:530px;font-size:1rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn.fill{background:var(--cyan);color:#10121d}.mini{display:flex;gap:20px;flex-wrap:wrap;margin-top:43px;color:var(--muted);font: .67rem var(--mono);letter-spacing:.08em}.mini span:before{content:"✳ ";color:var(--violet)}
+.stage{height:420px;position:relative;display:grid;place-items:center;perspective:900px}.ring{width:315px;height:315px;border:1px solid #65e5dc55;border-radius:50%;position:absolute;animation:spin 24s linear infinite;box-shadow:0 0 70px #65e5dc10,inset 0 0 60px #a89bff12}.ring:before,.ring:after{content:"";position:absolute;inset:27px;border:1px dashed #a89bff66;border-radius:50%}.ring:after{inset:60px;border-style:solid;border-color:#ff91b955}@keyframes spin{to{transform:rotate(360deg)}}
+.float{position:absolute;width:245px;min-height:155px;padding:20px;border:1px solid #a89bff66;border-radius:19px;background:linear-gradient(145deg,#292e49f5,#171a2bf5);box-shadow:0 25px 65px #0006;backdrop-filter:blur(12px);animation:float 5s ease-in-out infinite;z-index:2}.float.main{width:260px;min-height:185px;display:flex;flex-direction:column;justify-content:space-between}.float.top{width:175px;min-height:105px;top:8px;right:0;animation-delay:-1.5s;transform:rotate(7deg)}.float.bottom{width:190px;min-height:105px;bottom:5px;left:0;animation-delay:-3s;transform:rotate(-7deg)}@keyframes float{0%,100%{translate:0 0}50%{translate:0 -15px}}.cardmeta{display:flex;justify-content:space-between;color:var(--muted);font: .62rem var(--mono)}.symbol{font:700 2.7rem var(--display);color:var(--cyan)}.cardtitle{font:600 1.1rem var(--display)}.sub{font-size:.7rem;color:var(--muted)}.equalizer{height:26px;display:flex;align-items:end;gap:5px}.equalizer i{width:7px;border-radius:5px;background:linear-gradient(var(--cyan),var(--violet));animation:eq 1.3s ease-in-out infinite alternate}.equalizer i:nth-child(1){height:40%}.equalizer i:nth-child(2){height:90%;animation-delay:.2s}.equalizer i:nth-child(3){height:60%;animation-delay:.4s}.equalizer i:nth-child(4){height:100%;animation-delay:.1s}.equalizer i:nth-child(5){height:70%;animation-delay:.3s}@keyframes eq{to{transform:scaleY(.5);transform-origin:bottom;opacity:.6}}
+section{padding:90px 0;border-top:1px solid #a89bff20}.heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px}.heading p{max-width:390px;color:var(--muted);font-size:.85rem;margin:0}h2{font:700 clamp(2.3rem,5vw,4rem)/1.06 var(--display);letter-spacing:-.07em;margin:9px 0}h2 em{font-style:normal;color:var(--violet)}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px}.art{min-height:260px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#252b45,#171a2a);display:grid;place-items:center;position:relative;overflow:hidden}.art:before{content:"";position:absolute;width:200px;height:200px;border:1px solid #65e5dc66;border-radius:50%;box-shadow:0 0 0 25px #65e5dc0c,0 0 0 50px #a89bff0c}.art strong{font:700 5rem var(--display);color:var(--cyan);z-index:1}.art small{position:absolute;bottom:16px;left:18px}.aboutcopy p{color:#bbc1d6;margin:0 0 16px}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:22px}.fact,.skill,.project,.journey article{background:#1a1e30c9;border:1px solid var(--line);border-radius:15px;padding:17px}.fact strong{display:block;color:var(--cyan);font-size:.85rem}.fact span{font-size:.7rem;color:var(--muted)}
+.skills{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.skill{padding:22px;transition:.25s}.skill:hover{transform:translateY(-6px);border-color:var(--cyan)}.skill b{font:700 1.8rem var(--display);color:var(--cyan)}.skill h3{margin:12px 0 4px;font:600 1.05rem var(--display)}.skill p,.project p,.journey p{font-size:.78rem;color:var(--muted);margin:0}
+.projects,.journey{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.project{min-height:220px;position:relative;overflow:hidden;padding:25px;background:linear-gradient(145deg,#252a44,#191c2e)}.project:after{content:"↗";position:absolute;right:15px;bottom:-23px;font:700 6rem var(--display);color:#65e5dc10}.project .tag{font: .63rem var(--mono);color:var(--cyan)}.project h3{font:600 1.5rem var(--display);margin:32px 0 8px}.journey article{padding:25px}.journey .icon{font-size:1.5rem;color:var(--pink)}.journey h3{font:600 1.1rem var(--display);margin:12px 0 5px}
+.contact{padding:clamp(28px,6vw,60px);border:1px solid #65e5dc66;border-radius:24px;background:radial-gradient(ellipse at 90% 5%,#a89bff24,transparent 45%),#1b2035}.contact h2{max-width:650px}.contactrow{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.contactrow p{max-width:460px;color:var(--muted);font-size:.84rem}footer{padding:26px 0;color:var(--muted);font: .67rem var(--mono)}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer b{color:var(--cyan)}
+.reveal{opacity:0;transform:translateY(22px);transition:.7s}.reveal.show{opacity:1;transform:none}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px}.stage{height:360px}.about{grid-template-columns:1fr;gap:25px}.art{min-height:210px}.heading{display:block}.heading p{margin-top:13px}.skills{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:72px;left:0;right:0;background:#171a2a;padding:22px;flex-direction:column}nav.open{display:flex}.menu{display:block}.navbtn{display:none}}
+@media(max-width:540px){.wrap{width:calc(100% - 34px)}h1{font-size:clamp(3.5rem,17vw,5.5rem)}section{padding:70px 0}.stage{height:330px}.ring{width:250px;height:250px}.float.main{width:220px;min-height:165px}.float.top{width:145px;right:-3px}.float.bottom{width:155px;left:-3px}.projects,.journey{grid-template-columns:1fr}.mini{gap:11px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#home">SK<b>✳</b></a><nav id="nav"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav><a class="navbtn" href="#contact">LET'S CONNECT ↗</a><button class="menu" id="menu" aria-label="Toggle menu">☰</button></div></header>
 <main>
-  <div class="wrap hero" id="home">
-    <div class="reveal">
-      <div class="eyebrow mono">A curious mind on a coding journey</div>
-      <h1>Shahfad<br><span>Khan.</span></h1>
-      <p class="hero-copy">Beginner Web Developer focused on learning the craft of building clean, useful and thoughtful experiences for the web.</p>
-      <div class="hero-actions">
-        <a class="button primary" href="#projects">EXPLORE MY WORK <span>↗</span></a>
-        <a class="button" href="#about">MORE ABOUT ME</a>
-      </div>
-      <div class="hero-note mono"><span><i class="dot"></i> OPEN TO LEARNING</span><span>HTML · CSS · JS · PYTHON</span></div>
-    </div>
-    <div class="visual reveal" aria-label="Decorative Shahfad Khan monogram">
-      <div class="orbit"><div class="monogram">SK</div><span class="orbit-label label-top">WEB DEVELOPER</span><span class="orbit-label label-bottom">LEARN · BUILD · GROW</span><i class="spark one"></i><i class="spark two"></i></div>
-    </div>
-  </div>
-
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head reveal"><div><div class="section-index">01 / THE PERSON</div><h2>A little about <em>me.</em></h2></div><p class="section-intro">Every great developer starts with curiosity. This is where my journey is taking shape.</p></div>
-      <div class="about-grid">
-        <div class="about-mark reveal"><small class="mono">EST. WITH CURIOSITY — ALWAYS LEARNING</small></div>
-        <div class="about-text reveal">
-          <p>Hey, I'm <span class="gold">Shahfad Khan</span> An aspiring web developer at the beginning of my development journey.</p>
-          <p>I'm learning how the web works and building my foundation with HTML, CSS and JavaScript, while also exploring Python. I enjoy turning ideas into pages, experimenting with code and improving one project at a time.</p>
-          <p>My goal is simple: stay curious, keep creating and grow into a developer who builds things that are both useful and enjoyable to use.</p>
-          <div class="about-facts">
-            <div class="fact"><strong>Beginner</strong><span>Current level</span></div>
-            <div class="fact"><strong>4 technologies</strong><span>Learning toolkit</span></div>
-            <div class="fact"><strong>Always curious</strong><span>Mindset</span></div>
-            <div class="fact"><strong>In progress</strong><span>Developer journey</span></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="wrap">
-      <div class="section-head reveal"><div><div class="section-index">02 / THE TOOLKIT</div><h2>Skills & <em>tools.</em></h2></div><p class="section-intro">The technologies I'm currently learning and practising. More tools will join the toolkit as I grow.</p></div>
-      <div class="skills-grid">
-        <article class="skill reveal"><div class="num">01 / STRUCTURE</div><h3>HTML5</h3><p>Building the structure and meaning of web pages.</p></article>
-        <article class="skill reveal"><div class="num">02 / PRESENTATION</div><h3>CSS3</h3><p>Styling layouts, colours and responsive experiences.</p></article>
-        <article class="skill reveal"><div class="num">03 / INTERACTION</div><h3>JavaScript</h3><p>Learning to bring websites to life with interactivity.</p></article>
-        <article class="skill reveal"><div class="num">04 / PROGRAMMING</div><h3>Python</h3><p>Exploring programming fundamentals and problem-solving.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="wrap">
-      <div class="section-head reveal"><div><div class="section-index">03 / THE WORK</div><h2>Selected <em>projects.</em></h2></div><p class="section-intro">A space for projects built while learning. Add your real work here as you complete it.</p></div>
-      <div class="projects">
-        <article class="project reveal"><div class="project-top"><span class="tag">WEB DEVELOPMENT</span><span class="status">COMING SOON</span></div><h3>Your first website</h3><p>Your next HTML and CSS project can live here. Replace this card with its name, a short description and a link when it's ready.</p></article>
-        <article class="project reveal"><div class="project-top"><span class="tag">JAVASCRIPT / PYTHON</span><span class="status">COMING SOON</span></div><h3>Something you're building</h3><p>Showcase a small app, coding exercise or experiment. Small projects are meaningful milestones in a developer's journey.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="journey">
-    <div class="wrap">
-      <div class="section-head reveal"><div><div class="section-index">04 / THE PROCESS</div><h2>Learning in <em>progress.</em></h2></div><p class="section-intro">No shortcuts — just consistent practice, curiosity and the willingness to try again.</p></div>
-      <div class="learning">
-        <article class="learning-card reveal"><div class="icon">✳</div><div class="mono">CURRENT FOCUS</div><h3>Strengthening the fundamentals</h3><p>Practising semantic HTML, CSS layouts, responsive design and JavaScript basics.</p></article>
-        <article class="learning-card reveal"><div class="icon">↗</div><div class="mono">NEXT MILESTONE</div><h3>Build, publish, improve</h3><p>Turning practice into small complete projects, learning from feedback and sharing the progress.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap">
-      <div class="contact-box reveal">
-        <div class="mono">05 / START A CONVERSATION</div>
-        <h2>Have an idea? Let's make something <em class="gold" style="font-family:var(--serif);font-weight:500">meaningful.</em></h2>
-        <div class="contact-bottom"><p>I'm always happy to connect, learn from others and talk about web development. Add your real email and social links before publishing this site.</p><a class="button primary" href="mailto:your-email@example.com?subject=Hello%20Shahfad">SAY HELLO <span>↗</span></a></div>
-      </div>
-    </div>
-  </section>
-</main>
-<footer><div class="wrap footer-inner"><span><strong>SK.</strong> &nbsp; Designed with curiosity by Shahfad Khan.</span><span>© <span id="year"></span> · KEEP LEARNING, KEEP BUILDING.</span></div></footer>
+<div class="wrap hero" id="home"><div class="reveal"><div class="status mono"><i class="pulse"></i> LEARNING · BUILDING · EVOLVING</div><h1>Shahfad<span>Khan</span></h1><p class="lead">Aspiring web developer exploring the art of turning ideas into interactive digital experiences. Currently learning HTML, CSS, JavaScript and Python — one line of code at a time.</p><div class="actions"><a class="btn fill" href="#projects">EXPLORE MY WORK ↘</a><a class="btn" href="#about">GET TO KNOW ME</a></div><div class="mini"><span>BEGINNER DEVELOPER</span><span>HTML · CSS · JS · PYTHON</span></div></div>
+<div class="stage reveal"><div class="ring"></div><div class="float main"><div class="cardmeta"><span>CREATIVE PROCESS</span><span>01 / 04</span></div><div><div class="symbol">&lt;/&gt;</div><div class="cardtitle">Ideas into interfaces</div><div class="sub">Curiosity is my starting point.</div></div><div class="equalizer"><i></i><i></i><i></i><i></i><i></i></div></div><div class="float top"><div class="cardmeta"><span>TOOLKIT</span><span>✳</span></div><div class="cardtitle" style="margin-top:12px;color:var(--violet)">HTML / CSS</div><div class="sub">The building blocks</div></div><div class="float bottom"><div class="cardmeta"><span>IN PROGRESS</span><span>↗</span></div><div class="cardtitle" style="margin-top:12px;color:var(--pink)">Keep creating</div><div class="sub">Small steps. Real growth.</div></div></div></div>
+<section id="about"><div class="wrap"><div class="heading reveal"><div><div class="mono">01 — WHO I AM</div><h2>Curious by nature.<br><em>Developer in progress.</em></h2></div><p>I'm at the beginning of my web development journey, building strong foundations through practice and experimentation.</p></div><div class="about"><div class="art reveal"><strong>SK</strong><small class="mono">MADE OF CURIOSITY</small></div><div class="aboutcopy reveal"><p>Hey, I'm <b style="color:var(--cyan)">Shahfad Khan</b>. I enjoy learning how websites work, exploring new ideas and seeing a design come alive in the browser.</p><p>Right now, I'm developing my skills in HTML, CSS and JavaScript, while also learning Python. I believe progress comes from building things, making mistakes and improving with every attempt.</p><p>This portfolio is a snapshot of my journey — a place to share what I'm learning and the projects I create along the way.</p><div class="facts"><div class="fact"><strong>Beginner</strong><span>Current level</span></div><div class="fact"><strong>4 technologies</strong><span>Learning now</span></div><div class="fact"><strong>Web development</strong><span>Main interest</span></div><div class="fact"><strong>Always learning</strong><span>My mindset</span></div></div></div></div></div></section>
+<section id="skills"><div class="wrap"><div class="heading reveal"><div><div class="mono">02 — MY TOOLKIT</div><h2>Things I'm <em>learning.</em></h2></div><p>My current toolkit. Each technology is a new way to solve problems and bring ideas to life.</p></div><div class="skills"><article class="skill reveal"><b>&lt;/&gt;</b><h3>HTML</h3><p>Structuring content for the web.</p></article><article class="skill reveal"><b>✳</b><h3>CSS</h3><p>Creating layouts, style and responsive pages.</p></article><article class="skill reveal"><b>JS</b><h3>JavaScript</h3><p>Adding logic and interactivity to websites.</p></article><article class="skill reveal"><b>Py</b><h3>Python</h3><p>Learning programming and problem-solving.</p></article></div></div></section>
+<section id="projects"><div class="wrap"><div class="heading reveal"><div><div class="mono">03 — THE PLAYGROUND</div><h2>Experiments & <em>projects.</em></h2></div><p>This section is ready for your real projects. Add each new build here as your skills grow.</p></div><div class="projects"><article class="project reveal"><div class="tag">01 / FRONT-END · YOUR NEXT BUILD</div><h3>First web experience</h3><p>Replace this card with your first completed HTML and CSS website, a short description and its live link.</p></article><article class="project reveal"><div class="tag">02 / CODE EXPERIMENT · YOUR NEXT BUILD</div><h3>Little idea, big potential</h3><p>Show a JavaScript interaction or a Python mini-project here. Every experiment deserves a place in your journey.</p></article></div></div></section>
+<section id="journey"><div class="wrap"><div class="heading reveal"><div><div class="mono">04 — WHAT'S NEXT</div><h2>The journey <em>continues.</em></h2></div><p>Learning is not a race. I'm focused on steady progress and making every project a little better than the last.</p></div><div class="journey"><article class="reveal"><div class="icon">✳</div><div class="mono">RIGHT NOW</div><h3>Build the fundamentals</h3><p>Practising semantic HTML, CSS layouts, responsive design and JavaScript basics.</p></article><article class="reveal"><div class="icon">↗</div><div class="mono">UP NEXT</div><h3>Make it real</h3><p>Creating complete mini-projects, sharing them online and learning from feedback.</p></article></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact reveal"><div class="mono">05 — SAY HELLO</div><h2>Good things begin with a <em>conversation.</em></h2><div class="contactrow"><p>Want to connect, share an idea or talk about learning web development? I'd be glad to hear from you. Add your real email address to activate this contact link.</p><a class="btn fill" href="mailto:your-email@example.com?subject=Hello%20Shahfad">GET IN TOUCH ↗</a></div></div></div></section>
+</main><footer><div class="wrap"><span><b>SK ✳</b> &nbsp; Shahfad Khan</span><span>BUILT WITH CURIOSITY · © <span id="year"></span></span></div></footer>
 <script>
-  const menuBtn = document.getElementById('menuBtn');
-  const navLinks = document.getElementById('navLinks');
-  menuBtn.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', String(isOpen));
-    menuBtn.textContent = isOpen ? '×' : '☰';
-  });
-  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    navLinks.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-    menuBtn.textContent = '☰';
-  }));
-  document.getElementById('year').textContent = new Date().getFullYear();
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, {threshold: 0.12});
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-</script>
-</body>
-</html>
+const menu=document.getElementById('menu'),nav=document.getElementById('nav');menu.addEventListener('click',()=>{nav.classList.toggle('open');menu.textContent=nav.classList.contains('open')?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.textContent='☰'}));document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const stage=document.querySelector('.stage');if(matchMedia('(pointer:fine)').matches){stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;stage.querySelectorAll('.float').forEach((c,i)=>{c.style.marginLeft=(x*(i?15:10))+'px';c.style.marginTop=(y*(i?12:8))+'px'})});stage.addEventListener('pointerleave',()=>stage.querySelectorAll('.float').forEach(c=>c.style.margin=''))}
+</script></body></html>
